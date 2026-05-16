@@ -1,0 +1,35 @@
+# Delphi build outputs
+Win32/
+Win64/
+Android/
+Android64/
+OSX*/
+Linux64/
+Debug/
+Release/
+*.dcu
+*.dcuil
+*.bpl
+*.dcp
+*.exe
+*.map
+*.rsm
+*.tds
+*.identcache
+*.local
+
+# Delphi IDE generated files
+__history/
+*.~*
+*.stat
+*.deployproj
+*.res~
+
+# Boss dependencies
+modules/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

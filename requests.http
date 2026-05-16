@@ -1,0 +1,25 @@
+@baseUrl = http://localhost:9000
+
+### Status da API
+GET {{baseUrl}}/
+
+### Health check
+GET {{baseUrl}}/ping
+
+### Rota de teste com GET
+GET {{baseUrl}}/api/v1/teste
+
+### Rota de teste com POST
+POST {{baseUrl}}/api/v1/teste
+Content-Type: application/json
+
+{
+  "nome": "Carlos",
+  "mensagem": "Teste da API REST com Horse"
+}
+
+### Soma usando query string
+GET {{baseUrl}}/api/v1/soma?a=2&b=3
+
+### Multiplicacao usando parametros de rota
+GET {{baseUrl}}/api/v1/multiplicar/2/3
